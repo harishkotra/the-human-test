@@ -1,0 +1,6 @@
+{
+  "name": "The Human Test",
+  "description": "A satirical, high-speed CAPTCHA-testing game to prove your humanity through 10 increasingly bizarre and funny tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
