@@ -128,3 +128,15 @@ We welcome contributions from biological developers! Here are a few challenging 
 - **Audio Recaptcha Senses**: Integrate an auditory decoder sequence requiring players to transcribe a voice reciting numbers embedded under thick industrial factory noise.
 - **New Difficulty Level: "Organic Vegetable"**: Add an extremely relaxed difficulty level that extends time budgets by $4$ times, adding humorous consoling logs on the administrative pane.
 - **Global Leaderboard Sync**: Connect a Firebase Firestore index to record the fastest biological conformance completions.
+
+## License
+
+MITNC-1.1: MIT-style terms plus a No Capture clause.
+
+Use, copy, modify, merge, publish, distribute and sell this freely, commercial use included.
+
+It is not OSI open source. A lab that trains on public knowledge and then restricts public
+research, or VIP-gates frontier models to a hand-picked few, is excluded from the license
+until that conduct has been cured publicly for 30 consecutive days.
+
+See [LICENSE](LICENSE) for the full text.
